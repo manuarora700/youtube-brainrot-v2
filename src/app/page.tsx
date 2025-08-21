@@ -1,6 +1,10 @@
-import DarkModeBrainrot from "@/components/dark-mode-brainrot";
+import { Grid } from "@/components/grid";
 import Image from "next/image";
 
 export default function Home() {
-  return <DarkModeBrainrot />;
+  return (
+    <section>
+      <Grid />
+    </section>
+  );
 }
